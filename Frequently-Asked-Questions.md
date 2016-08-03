@@ -5,7 +5,7 @@ Currently, our modified Caffe toolbox and dense_flow toolbox only support Linux 
 ####1. How can I generate the optical flow & the warped optical flow images?
 
 ####2. Cannot compile the dense_flow toolbox
-Dense flow relies on an addition dependency: `libzip`. Please use your package manager to install it.
+Dense flow relies on an additional dependency: `libzip`. Please use your package manager to install it.
 
 ## Training TSN
 
