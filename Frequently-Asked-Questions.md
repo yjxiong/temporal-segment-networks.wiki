@@ -4,7 +4,7 @@ Currently, our modified Caffe toolbox and dense_flow toolbox only support Linux 
 ## Data Preparation
 ####1. How can I generate the optical flow & the warped optical flow images?
 
-Please see [READMEhttps://github.com/yjxiong/temporal-segment-networks#extract-frames-and-optical-flow-images)
+Please see [README](https://github.com/yjxiong/temporal-segment-networks#extract-frames-and-optical-flow-images)
 
 ####2. Cannot compile the dense_flow toolbox
 Dense flow relies on an additional dependency: `libzip`. Please use your package manager to install it.
