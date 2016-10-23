@@ -25,5 +25,5 @@ Easy, there is nothing wrong. The reported accuracy is video-level testing resul
 ## Contact
 
 For other questions and inquiries, contact 
-- Yuanjun Xiong: xy012@ie.cuhk.edu.hk 
+- Yuanjun Xiong: yjxiong@ie.cuhk.edu.hk 
 - Limin Wang: lmwang.nju@gmail.com.
