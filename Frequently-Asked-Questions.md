@@ -17,7 +17,9 @@ Perhaps the file lists need to be generated again. Please see [README](https://g
 ## Testing TSN
 
 ####1. Caffe reports way lower accuracies in on-the-fly validation than what you guys reported, what's wrong?
-Easy, there is nothing wrong. The reported numbers in the paper is the video-level testing results using 25 frames per video. Please follow the [intructions](https://github.com/yjxiong/temporal-segment-networks#testing-provided-models) provided to test your trained models and check the results 
+Easy, there is nothing wrong. Numbers you see during training are just for monitoring the training process. 
+
+The reported numbers in the paper are the video-level testing results using 25 frames per video. Please follow the [intructions](https://github.com/yjxiong/temporal-segment-networks#testing-provided-models) provided to test your trained models and check the results 
 
 
 *More to be added...*
