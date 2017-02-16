@@ -1,13 +1,16 @@
 ### Which platform is supported?
 Currently, our modified Caffe toolbox and dense_flow toolbox only support Linux platform. You are welcome to make a PR if you manage to run them on Mac/Windows. 
 
-## Data Preparation
+## Preparation
 ####1. How can I generate the optical flow & the warped optical flow images?
 
 Please see [README](https://github.com/yjxiong/temporal-segment-networks#extract-frames-and-optical-flow-images)
 
 ####2. Cannot compile the dense_flow toolbox
 Dense flow relies on an additional dependency: `libzip`. Please use your package manager to install it.
+
+####3. The folders holding the extracted frames are all empty. 
+This is due to the dense_flow tool not able to open any video. The reason is usually the failure of building the companioned OpenCV with VideIO support. On systems having other OpenCV installations, the dense_flow is thus linked to those installations, which typically do not have VideoIO support.
 
 ## Training TSN
 
