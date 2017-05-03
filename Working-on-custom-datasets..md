@@ -34,7 +34,7 @@ https://github.com/yjxiong/temporal-segment-networks/blob/master/pyActionRecog/b
 In general, any function that translates your dataset annotation files to the above data structure will work in the TSN codebase.
 
 ### 2. Register the parser
-With a well-written parser the conform the above requirements, now is time to make the framework know it. For this, we can add the parse function to a dict of parsers, its key will the "name" of the dataset use by the framework, such as `ucf101` and `hmdb51`. See here for how to do it.
+With a well-written parser that conforms the above requirements, now it is time to make the framework know it. For this, we can add the parse function to a dict of parsers, its key will the "name" of the dataset use by the framework, such as `ucf101` and `hmdb51`. See here for how to do it.
 https://github.com/yjxiong/temporal-segment-networks/blob/master/pyActionRecog/__init__.py#L5
 
 ### 3. Generate file lists
