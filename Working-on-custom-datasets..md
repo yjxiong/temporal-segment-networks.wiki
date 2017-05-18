@@ -26,16 +26,14 @@ Here is an abstract way of illustrating the data structure
 
 #### Write a parser
 Given the above data structure, the task is to write a parser. The examples can be seen in
-https://github.com/yjxiong/temporal-segment-networks/blob/master/pyActionRecog/benchmark_db.py#L64
-and 
-https://github.com/yjxiong/temporal-segment-networks/blob/master/pyActionRecog/benchmark_db.py#L82
-.
+[here](https://github.com/yjxiong/temporal-segment-networks/blob/master/pyActionRecog/benchmark_db.py#L64) and
+[here](https://github.com/yjxiong/temporal-segment-networks/blob/master/pyActionRecog/benchmark_db.py#L82).
 
 In general, any function that translates your dataset annotation files to the above data structure will work in the TSN codebase.
 
 ### 2. Register the parser
-With a well-written parser that conforms the above requirements, now it is time to make the framework know it. For this, we can add the parse function to a dict of parsers, its key will the "name" of the dataset use by the framework, such as `ucf101` and `hmdb51`. See here for how to do it.
-https://github.com/yjxiong/temporal-segment-networks/blob/master/pyActionRecog/__init__.py#L5
+With a well-written parser that conforms the above requirements, now it is time to make the framework know it. For this, we can add the parse function to a dict of parsers, its key will the "name" of the dataset use by the framework, such as `ucf101` and `hmdb51`. See [here](https://github.com/yjxiong/temporal-segment-networks/blob/master/pyActionRecog/__init__.py#L5
+) for how to do it.
 
 ### 3. Generate file lists
 The training of TSN models relies on a set of file lists. Once we added the parser to the framework, we can use it to generate the file lists. The command for generating the list files is as simple as 
@@ -52,4 +50,4 @@ With all the steps above completed, we can use the custom dataset just like how 
 
 For example, ActivityNet v1.2 and v1.3 datasets both have 2 "splits". The first is to train on `training` subset and test on `validation` subset. The second is to train on `training`+`validation` subset and test on `testing` subset. One can submit the test results of the second splits to the official test server to get the performance metrics. We have implemented an example parser for ActivityNet dataset at
 
-https://github.com/yjxiong/temporal-segment-networks/blob/master/pyActionRecog/benchmark_db.py#L117
+[ActivityNet Parser Sample](https://github.com/yjxiong/temporal-segment-networks/blob/master/pyActionRecog/benchmark_db.py#L117).
