@@ -32,7 +32,7 @@ Given the above data structure, the task is to write a parser. The examples can 
 In general, any function that translates your dataset annotation files to the above data structure will work in the TSN codebase.
 
 ### 2. Register the parser
-With a well-written parser that conforms the above requirements, now it is time to make the framework know it. For this, we can add the parse function to a dict of parsers, its key will the "name" of the dataset use by the framework, such as `ucf101` and `hmdb51`. See [here](https://github.com/yjxiong/temporal-segment-networks/blob/master/pyActionRecog/__init__.py#L5
+With a well-written parser that conforms the above requirements, now it is time to make the framework recognize it. For this, we can add the parser function to a dict of parsers, its key will be the "name" of the dataset used by the framework, such as `ucf101` and `hmdb51`. See [here](https://github.com/yjxiong/temporal-segment-networks/blob/master/pyActionRecog/__init__.py#L5
 ) for how to do it.
 
 ### 3. Generate file lists
@@ -42,6 +42,14 @@ The training of TSN models relies on a set of file lists. Once we added the pars
 bash scripts/build_file_list.sh DATASET_NAME FRAME_PATH
 ```
 where the `DATASET_NAME` is what we used to register the parser in step 2.
+
+Or you can use the more detailed command 
+
+```
+python tools/build_file_list.py ${DATASET} ${FRAME_PATH} --shuffle --num_split 1
+```
+
+where `num_split` specify how many types of split this dataset has. `shuffle` indicates whether we should shuffle the file list for training.
 
 Of course one has to extract the frames and optical flow images before this (see [here](https://github.com/yjxiong/temporal-segment-networks#extract-frames-and-optical-flow-images)).
 
